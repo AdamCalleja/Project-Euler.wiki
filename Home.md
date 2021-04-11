@@ -4,4 +4,5 @@ This wiki will contain the notes I make as I progress through the first 100 Proj
 
 ## Topics 
 
+[Prime Numbers](https://github.com/AdamCalleja/Project-Euler/wiki/Prime-Numbers)
 
