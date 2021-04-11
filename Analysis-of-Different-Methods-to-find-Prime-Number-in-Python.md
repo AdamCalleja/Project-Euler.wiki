@@ -2,3 +2,8 @@
 
 # Analysis of Different Methods to find Prime Number in Python
 
+
+
+### Reference
+
+GeeksforGeeks (2021) *Analysis of Different Methods to find Prime Number in Python*. Available from: [https://www.geeksforgeeks.org/analysis-different-methods-find-prime-number-python/](https://www.geeksforgeeks.org/analysis-different-methods-find-prime-number-python/) [Accessed 11th April 2021]
