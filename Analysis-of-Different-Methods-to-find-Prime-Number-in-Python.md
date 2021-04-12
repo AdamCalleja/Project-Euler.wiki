@@ -2,7 +2,11 @@
 
 # Analysis of Different Methods to find Prime Number in Python
 
+### What is a Prime Number?
 
+<details>
+<summary></summary>
+<details>
 
 ### Reference
 
