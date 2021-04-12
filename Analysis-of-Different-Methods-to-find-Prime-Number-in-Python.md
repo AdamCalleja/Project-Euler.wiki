@@ -6,17 +6,17 @@
 
 <details>
 <summary>What is a prime number?</summary>
-    - **A prime number** is a positive integer which is divisible only by itself and 1. 
+    - A prime number is a positive integer which is divisible only by itself and 1. 
 </details>
 
 <details>
 <summary>What is a composite number?</summary>
-    - **A composite number** - is a number that has factors other than 1 and itself. 
+    - A composite number - is a number that has factors other than 1 and itself. 
 </details>
 
 <details>
-<summary>Is the number **1** a prime number or a composite number?</summary>
-    - The integer **1** us neither a prime number nor a composite number. 
+<summary>Is the number 1 a prime number or a composite number?</summary>
+    - The integer 1 is neither a prime number nor a composite number. 
 </details>
 
 ### Reference
