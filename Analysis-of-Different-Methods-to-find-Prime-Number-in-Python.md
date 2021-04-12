@@ -30,7 +30,12 @@
 
 <details>
 <summary>What is a simple improvement that can be made to my original method?</summary>
-   
+- You can reduce the number of divisors that you check for. There is a fine line which acts as the mirror, where the factors are equal above and below the line. 
+</details>
+
+<details>
+<summary>Where is this mirror line for factorisation?</summary>
+- The mirror line is the square root of the number (or one above the square root if the number is a perfect square). 
 </details>
 
 ### Reference
