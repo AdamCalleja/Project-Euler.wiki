@@ -19,6 +19,20 @@
     - The integer 1 is neither a prime number nor a composite number. 
 </details>
 
+### My Original Method
+
+<details>
+<summary>Why was my original method inefficient?</summary>
+- My original method was inefficient because I went through all of the integers from 1 to the limit and I checked if each integer had any factors. I checked for the factors by iterating through all of the numbers from 1 to the integer. This is a very inefficient method. 
+</details>
+
+### Alternative Methods
+
+<details>
+<summary>What is a simple improvement that can be made to my original method?</summary>
+   
+</details>
+
 ### Reference
 
 GeeksforGeeks (2021) *Analysis of Different Methods to find Prime Number in Python*. Available from: [https://www.geeksforgeeks.org/analysis-different-methods-find-prime-number-python/](https://www.geeksforgeeks.org/analysis-different-methods-find-prime-number-python/) [Accessed 11th April 2021]
