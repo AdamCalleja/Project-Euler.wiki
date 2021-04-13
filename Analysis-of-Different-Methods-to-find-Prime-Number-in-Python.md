@@ -11,7 +11,7 @@
 
 <details>
 <summary>What is a composite number?</summary>
-    - A composite number - is a number that has factors other than 1 and itself. 
+    - A composite number is a number that has factors other than 1 and itself. 
 </details>
 
 <details>
