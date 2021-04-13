@@ -34,6 +34,11 @@
 </details>
 
 <details>
+<summary>How does the improvement above make the function more efficient?</summary>
+- This improvement makes the function more efficient because it halves the number of divisors that you have to iterate through. 
+</details>
+
+<details>
 <summary>Where is this mirror line for factorisation?</summary>
 - The mirror line is the square root of the number (or one above the square root if the number is a perfect square). 
 </details>
