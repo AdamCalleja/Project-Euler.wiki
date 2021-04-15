@@ -45,8 +45,8 @@
 
 <details>
 <summary>Explain how you can make the function even more efficient:</summary>
-- You can optimise the function further by only iterating through the odd numbers. You can do this because all of the even numbers, other than 2, are composite numbers (non-prime). As a result, there is no point in iterating through these numbers. 
-- This will make the code more efficient since it will reduce the amount of numbers that you have to iterate through. 
+- You can optimize the function further by instantly returning 'False' for all even numbers above 2. You can do this because all even numbers (apart from 2) are composite numbers (non-prime). As a result, there is no need to iterate through all of the divisors if it is an even number. 
+- This will make the code more efficient since it will not iterate through the divisors of the even numbers. Instead it will just test if a number is even and if it is, it will return False. 
 </details>
 
 ### Reference
