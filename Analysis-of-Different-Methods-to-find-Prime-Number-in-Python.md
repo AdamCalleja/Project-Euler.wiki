@@ -43,6 +43,12 @@
 - The mirror line is the square root of the number (or one above the square root if the number is a perfect square). 
 </details>
 
+<details>
+<summary>Explain how you can make the function even more efficient:</summary>
+- You can optimise the function further by only iterating through the odd numbers. You can do this because all of the even numbers, other than 2, are composite numbers (non-prime). As a result, there is no point in iterating through these numbers. 
+- This will make the code more efficient since it will reduce the amount of numbers that you have to iterate through. 
+</details>
+
 ### Reference
 
 GeeksforGeeks (2021) *Analysis of Different Methods to find Prime Number in Python*. Available from: [https://www.geeksforgeeks.org/analysis-different-methods-find-prime-number-python/](https://www.geeksforgeeks.org/analysis-different-methods-find-prime-number-python/) [Accessed 11th April 2021]
