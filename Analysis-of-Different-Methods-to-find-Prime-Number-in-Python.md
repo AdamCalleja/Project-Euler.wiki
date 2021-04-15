@@ -49,6 +49,8 @@
 - This will make the code more efficient since it will not iterate through the divisors of the even numbers. Instead it will just test if a number is even and if it is, it will return False. 
 </details>
 
+### The Sieve Method
+
 ### Reference
 
 GeeksforGeeks (2021) *Analysis of Different Methods to find Prime Number in Python*. Available from: [https://www.geeksforgeeks.org/analysis-different-methods-find-prime-number-python/](https://www.geeksforgeeks.org/analysis-different-methods-find-prime-number-python/) [Accessed 11th April 2021]
