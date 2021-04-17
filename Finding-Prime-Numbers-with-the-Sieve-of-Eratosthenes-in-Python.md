@@ -19,9 +19,9 @@
 <details>
 <summary>How does the Sieve of Eratosthenes work?</summary>
 - You create a list of integers from 2 to the limit (the highest number you want to check), marking them all as prime. <br />
-- Let **p** equal 2 (the smallest prime number). <br />
-- Mark all multiples of **p** as composite (non-prime) but do not mark **p** as composite. <br />
-- Set **p** to the next number marked as prime. </br>
+- Let p equal 2 (the smallest prime number). <br />
+- Mark all multiples of p as composite (non-prime) but do not mark p as composite. <br />
+- Set** p** to the next number marked as prime. </br>
 - Repeat the steps above until all remaining numbers are composite. 
 </details>
 
