@@ -51,6 +51,21 @@
 
 ### The Sieve Method
 
+<details>
+<summary>What does the sieve method do?</summary>
+- The sieve method prints all the prime numbers smaller than or equal to a given number. 
+</details>
+
+<details>
+<summary>What is an advantage of the sieve method?</summary>
+- The sieve method is considered to be the most efficient method to generate all the primes smaller than a given number.
+</details>
+
+<details>
+<summary>Can the sieve method be used to check if a particular number is prime?</summary>
+- No.
+</details>
+
 ### Reference
 
 GeeksforGeeks (2021) *Analysis of Different Methods to find Prime Number in Python*. Available from: [https://www.geeksforgeeks.org/analysis-different-methods-find-prime-number-python/](https://www.geeksforgeeks.org/analysis-different-methods-find-prime-number-python/) [Accessed 11th April 2021]
